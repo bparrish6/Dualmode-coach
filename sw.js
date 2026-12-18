@@ -1,5 +1,5 @@
-const CACHE = 'dualmode-pwa-v2';
-const ASSETS = ['./', './index.html', './manifest.webmanifest'];
+const CACHE = 'dualmode-pwa-techniques-v1';
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './technique-settings.html'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
