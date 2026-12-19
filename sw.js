@@ -1,5 +1,5 @@
 const CACHE = 'dualmode-pwa-unified-v1';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './hybrid-plan.html', './hybrid-plan.js'];
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './hybrid-plan.html', './hybrid-plan.js', './nutrition.html', './nutrition.js'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
