@@ -1,1 +1,8 @@
-{"name": "DualMode AI", "short_name": "DualMode", "start_url": "./index.html", "display": "standalone", "background_color": "#0b1020", "theme_color": "#0b1020"}
+{
+  "name": "OCTAVIRON | Strength for Today. Legacy for Tomorrow.",
+  "short_name": "OCTAVIRON",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020"
+}
