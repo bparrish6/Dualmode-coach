@@ -1,5 +1,5 @@
-const CACHE = 'dualmode-pwa-strengthplan-v1';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './technique-settings.html', './ride-import.html', './ride-import.js', './strength-plan.html', './strength-plan.js'];
+const CACHE = 'dualmode-pwa-cyclingplan-v1';
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './technique-settings.html', './ride-import.html', './ride-import.js', './strength-plan.html', './strength-plan.js', './cycling-plan.html', './cycling-plan.js'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
