@@ -1,5 +1,5 @@
-const CACHE = 'dualmode-pwa-library-v2';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './hybrid-plan.html', './hybrid-plan.js', './nutrition.html', './nutrition.js','./meals.js','./exercise-collection.html','./exercise-collection.js'];
+const CACHE = 'dualmode-pwa-allplans-v4';
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './hybrid-plan.html', './hybrid-plan.js', './nutrition.html', './nutrition.js','./meals.js','./exercise-collection.html','./exercise-collection.js','./progression.html','./progression.js','./progression-engine.js'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
